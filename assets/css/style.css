@@ -203,7 +203,10 @@ body.active { overflow: hidden; }
 
 .h4 { font-size: var(--fs-5); }
 
-.w-100 { width: 100%; }
+.w-100 {
+  width: 100%;
+  height: auto;
+}
 
 .btn {
   max-width: max-content;
@@ -1329,6 +1332,11 @@ textarea.input-field {
     margin-bottom: 0;
   }
 
+
+  .hero picture {
+    display: block;
+    height: 100%;
+  }
 
   .hero img {
     height: 100%;

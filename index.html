@@ -13,9 +13,16 @@
   <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
 
   <!-- 
+    - preload hero portrait for instant first paint
+  -->
+  <link rel="preload" as="image" href="./assets/images/me_smile12.webp" type="image/webp" media="(min-width: 992px)" fetchpriority="high">
+  <link rel="preload" as="image" href="./assets/images/dp-768.webp" type="image/webp" media="(min-width: 768px) and (max-width: 991.98px)" fetchpriority="high">
+  <link rel="preload" as="image" href="./assets/images/me_smile12-800.webp" type="image/webp" media="(max-width: 767.98px)" fetchpriority="high">
+
+  <!-- 
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=3">
+  <link rel="stylesheet" href="./assets/css/style.css?v=4">
 
   <!-- 
     - google font link
@@ -108,11 +115,11 @@
         <figure class="hero-banner">
 
           <picture>
-            <source srcset="./assets/images/me_smile12.png" media="(min-width: 992px)">
-            <source srcset="./assets/images/dp-768.png" media="(min-width: 768px)">
-            <source srcset="./assets/images/me_smile12.png" media="(min-width: 500px)">
-            <img src="./assets/images/me_smile12.png" alt="A man in a grey jacket with a happy expression"
-              class="w-100">
+            <source srcset="./assets/images/me_smile12.webp" type="image/webp" media="(min-width: 992px)">
+            <source srcset="./assets/images/dp-768.webp" type="image/webp" media="(min-width: 768px)">
+            <source srcset="./assets/images/me_smile12-800.webp" type="image/webp">
+            <img src="./assets/images/me_smile12.webp" alt="A man in a grey jacket with a happy expression"
+              width="1600" height="1236" class="w-100" fetchpriority="high" decoding="async">
           </picture>
 
         </figure>
@@ -176,7 +183,7 @@
             <a href="#portfolio" class="stats-card">
 
               <div class="card-icon">
-                <img src="./assets/images/ds1.png" alt="Microscope icon">
+                <img src="./assets/images/ds1.png" alt="Microscope icon" loading="lazy" decoding="async">
               </div>
 
               <h3 class="h3 card-title">
@@ -192,7 +199,7 @@
             <a href="#portfolio" class="stats-card">
 
               <div class="card-icon">
-                <img src="./assets/images/ml1.png" alt="Bar chart icon">
+                <img src="./assets/images/ml1.png" alt="Bar chart icon" loading="lazy" decoding="async">
               </div>
 
               <h3 class="h3 card-title">
@@ -208,7 +215,7 @@
             <a href="#portfolio" class="stats-card">
 
               <div class="card-icon">
-                <img src="./assets/images/dl1.png" alt="Human brain icon">
+                <img src="./assets/images/dl1.png" alt="Human brain icon" loading="lazy" decoding="async">
               </div>
 
               <h3 class="h3 card-title">
@@ -235,8 +242,8 @@
       <section class="about" id="about">
 
         <figure class="about-banner">
-          <img src="./assets/images/dp-banner.png" alt="A man in a black jacket and sunglass posing with a smile"
-            class="w-100">
+          <img src="./assets/images/dp-banner.webp" alt="A man in a black jacket and sunglass posing with a smile"
+            width="900" height="1106" class="w-100" loading="lazy" decoding="async">
         </figure>
 
         <div class="about-content section-content">
@@ -400,7 +407,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Research-Paper-RAG-chatbot" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/rag-academic.png" class="w-100" alt="Agentic RAG Chatbot for Academic Research logo">
+                <img src="./assets/images/rag-academic.png" width="320" height="256" class="w-100" alt="Agentic RAG Chatbot for Academic Research logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -415,7 +422,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Traffic-Video-Analytics-Project" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/traffic-analytics.png" class="w-100" alt="Real-Time Traffic Video Analytics logo">
+                <img src="./assets/images/traffic-analytics.png" width="320" height="256" class="w-100" alt="Real-Time Traffic Video Analytics logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -430,7 +437,7 @@
           <li>
             <a href="https://github.com/salvirezwan/E-commerce-AI-Agent" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/messenger-agent.png" class="w-100" alt="E-Commerce AI Agent for Facebook Messenger logo">
+                <img src="./assets/images/messenger-agent.png" width="320" height="256" class="w-100" alt="E-Commerce AI Agent for Facebook Messenger logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -445,7 +452,7 @@
           <li>
             <a href="https://github.com/salvirezwan/MLOPS-Drift-Pipeline-Project" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/mlops-pipeline.png" class="w-100" alt="Automated MLOps Pipeline logo">
+                <img src="./assets/images/mlops-pipeline.png" width="320" height="256" class="w-100" alt="Automated MLOps Pipeline logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -460,7 +467,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Agentic-AI-for-Corporate-Innovation-Workflow-Automation" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/agent.png" class="w-100" alt="AI Agent logo">
+                <img src="./assets/images/agent.png" width="320" height="212" class="w-100" alt="AI Agent logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -476,7 +483,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Bangla-RAG-System" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/rag.png" class="w-100" alt="Book logo">
+                <img src="./assets/images/rag.webp" width="880" height="495" class="w-100" alt="Book logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -492,7 +499,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Traffic-Sign-Detection" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/traffic.png" class="w-100" alt="Traffic Sign logo">
+                <img src="./assets/images/traffic.webp" width="880" height="575" class="w-100" alt="Traffic Sign logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -509,7 +516,7 @@
           <li>
             <a href="https://github.com/salvirezwan/DataCamp-Data-Scientist-Certification-Project" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/datacamp.png" class="w-100" alt="DataCamp logo">
+                <img src="./assets/images/datacamp.png" width="225" height="141" class="w-100" alt="DataCamp logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -525,7 +532,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Google-Data-Analytics-Capstone-Project---Coursera" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/google.png" class="w-100" alt="Google logo">
+                <img src="./assets/images/google.png" width="310" height="162" class="w-100" alt="Google logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -541,7 +548,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Basic-Pytorch-Projects---learnpytorch.io" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/foodvision.png" class="w-100" alt="Pizza and sushi logo">
+                <img src="./assets/images/foodvision.webp" width="880" height="495" class="w-100" alt="Pizza and sushi logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -557,7 +564,7 @@
           <li>
             <a href="https://github.com/salvirezwan/ARS-Travels-RDBMS-Project" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/travel.png" class="w-100" alt="Airplane logo">
+                <img src="./assets/images/travel.webp" width="880" height="603" class="w-100" alt="Airplane logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -573,7 +580,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Noise-Cancellation-Project" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/noise.png" class="w-100" alt="Loudspeaker logo">
+                <img src="./assets/images/noise.png" width="1920" height="888" class="w-100" alt="Loudspeaker logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -589,7 +596,7 @@
           <li>
             <a href="https://github.com/salvirezwan/ML-Project-Cricket-Score-Predictor" class="project-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/cricket.png" class="w-100" alt="Cricket bat and ball logo">
+                <img src="./assets/images/cricket.webp" width="880" height="567" class="w-100" alt="Cricket bat and ball logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -643,7 +650,7 @@
           <li>
             <a href="https://openreview.net/forum?id=YRE333q5iu" class="research-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/first_aid.png" class="w-100" alt="First Aid logo">
+                <img src="./assets/images/first_aid.png" width="320" height="208" class="w-100" alt="First Aid logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -660,7 +667,7 @@
           <li>
             <a href="https://arxiv.org/abs/2611.14059" class="research-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/hands.png" class="w-100" alt="Hands logo">
+                <img src="./assets/images/hands.png" width="275" height="209" class="w-100" alt="Hands logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -676,7 +683,7 @@
           <li>
             <a href="https://arxiv.org/abs/2610.19808" class="research-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/network.png" class="w-100" alt="Network logo">
+                <img src="./assets/images/network.png" width="320" height="200" class="w-100" alt="Network logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -692,7 +699,7 @@
           <li>
             <a href="" class="research-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/think.png" class="w-100" alt="Think logo">
+                <img src="./assets/images/think.png" width="280" height="197" class="w-100" alt="Think logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
@@ -708,7 +715,7 @@
           <li>
             <a href="https://github.com/salvirezwan/Speech-Emotion-Recognition" class="research-card" target="_blank">
               <figure class="card-banner">
-                <img src="./assets/images/speech.png" class="w-100" alt="Speech logo">
+                <img src="./assets/images/speech.png" width="239" height="176" class="w-100" alt="Speech logo" loading="lazy" decoding="async">
               </figure>
           
               <div class="card-content">
